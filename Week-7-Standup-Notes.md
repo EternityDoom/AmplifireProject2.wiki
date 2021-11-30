@@ -16,3 +16,21 @@
 * Last Time - Worked on Project 1 where possible.
 * Today - Finish Project 1 if at all possible.
 * Roadblocks - Time constraints.
+
+## Tuesday 11/30/2021
+### Douglas Lee
+* Last Time - Finished Project 1!
+* Today - Study for QC, work on the coding challenge. If there's any time left over, look into the presentation.
+* Roadblocks - None foreseen.
+### Emmanuel Edamwen
+* Last Time - Finished Project 1!
+* Today - Focus on platform developer certification, prepare for presentation.
+* Roadblocks - Lots of material to review for QC.
+### Jose Rodriguez
+* Last Time - Worked on the presentation, studied for QC.
+* Today - Coding challenge work, see if I can finish some presentation notes.
+* Roadblocks - QC is on two weeks instead of one. Time is limited.
+### Kale Moore
+* Last Time - Finished Project 1! Also downloaded the coding challenge repo and took a quick look.
+* Today - Coding challenge, Presentation.
+* Roadblocks - None foreseen.
