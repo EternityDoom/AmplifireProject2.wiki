@@ -1,4 +1,4 @@
-# Week 7 Standup Notes
+# Week 8 Standup Notes
 ## Monday 11/29/2021
 ### Douglas Lee
 * Last Time - Worked on Project 1 where possible, reviewed last week's material.
