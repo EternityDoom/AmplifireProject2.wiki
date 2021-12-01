@@ -34,3 +34,21 @@
 * Last Time - Finished Project 1! Also downloaded the coding challenge repo and took a quick look.
 * Today - Coding challenge, Presentation.
 * Roadblocks - None foreseen.
+
+## Wednesday 12/1/2021
+### Douglas Lee
+* Last Time - Finished coding challenge.
+* Today - Do the platform events and Aura components Trailhead badges. Practice presentation if possible.
+* Roadblocks - None foreseen.
+### Emmanuel Edamwen
+* Last Time - Practiced and studied for PD1, researched Aura components.
+* Today - Get the presentation finished, look into Project 2
+* Roadblocks - Balancing time between the three assignments.
+### Jose Rodriguez
+* Last Time - Looked over the PD1 material, reviewed aura component notes, finished coding challenge.
+* Today - Review PD1 and Aura component material. Work on the presentation. Nail down what business we'll model for Project 2.
+* Roadblocks - None foreseen.
+### Kale Moore
+* Last Time - Finished the coding challenge, got some more of the info for the presentation.
+* Today - Get the presentation finished and practice it. If time, get started on Project 2.
+* Roadblocks - We'll need some time as a team to practice the presentation.
