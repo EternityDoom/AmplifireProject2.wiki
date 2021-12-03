@@ -70,3 +70,21 @@
 * Last Time - Finished my part of the Presentation, worked on notes for presenting it.
 * Today - Finish the notes, practice the Presentation a few times, decide what business will be modeled for Project 2.
 * Roadblocks - Time constraints.
+
+## Friday 12/3/2021
+### Douglas Lee
+* Last Time - Finished presentation, practiced twice. Worked with group to decide on a business for Project 2.
+* Today - Presentation, start working on Project 2. Ideally do more over the weekend.
+* Roadblocks - Aura components are still unfamiliar.
+### Emmanuel Edamwen
+* Last Time - Finished presentation slides, practiced twice. Worked with group to decide on a business for Project 2.
+* Today - Presentation, study Aura components and PD1 material.
+* Roadblocks - Time balance, since there's other stuff on my schedule.
+### Jose Rodriguez
+* Last Time - Finished presentation, practiced twice. Worked with group to decide on a business for Project 2.
+* Today - Presentation, study the PD1 material.
+* Roadblocks - This afternoon's going to be busy. I'd like to meet with the group during the weekend.
+### Kale Moore
+* Last Time - Finished my presentation notes, practiced twice. Worked with group to decide on a business for Project 2.
+* Today - Presentation, get started on Project 2's work.
+* Roadblocks - None foreseen.
