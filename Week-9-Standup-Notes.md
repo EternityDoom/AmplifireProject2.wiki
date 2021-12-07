@@ -16,3 +16,21 @@
 * Last Time - Presented, created the first version of the base package (finally,) added the Food Stand custom object.
 * Today - Branch the GitHub repo, create a dependent package, work on an Apex class and LWC for Project 2. Also do the Quiz.
 * Roadblocks - The LWC I have in mind wants images, and getting those to work on an Experience Cloud site is tricky.
+
+## Tuesday 12/7/2021
+### Douglas Lee
+* Last Time - Quiz, reviewed last week's content.
+* Today - QC, more review, work on Project 2 as much as possible.
+* Roadblocks - None foreseen, maybe time constraints.
+### Emmanuel Edamwen
+* Last Time - Studied for 1-on-1, did Quiz, worked on the PD1-related Trailhead badges.
+* Today - Figure out what to make for Project 2, start working.
+* Roadblocks - Never worked with other people's code before. It'll take some getting used to.
+### Jose Rodriguez
+* Last Time - Quiz, studied some, but schedule complications kept me from doing much more.
+* Today - QC, 1-on-1, keep up with class material. Work more on Project 2.
+* Roadblocks - Time constraints. Was hoping to work together some today.
+### Kale Moore
+* Last Time - Quiz, made a dependent package in Project 2 and worked on an Apex class and a LWC inside it.
+* Today - QC, 1-on-1, finish the Apex class, finish the LWC if possible.
+* Roadblocks - Time constraints.
