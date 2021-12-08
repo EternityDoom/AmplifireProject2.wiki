@@ -34,3 +34,21 @@
 * Last Time - Quiz, made a dependent package in Project 2 and worked on an Apex class and a LWC inside it.
 * Today - QC, 1-on-1, finish the Apex class, finish the LWC if possible.
 * Roadblocks - Time constraints.
+
+## Wednesday 12/8/2021
+### Douglas Lee
+* Last Time - QC, 1-on-1, studied Aura components. Kept up with class's Visualforce material.
+* Today - Work on Project 2 as much as possible.
+* Roadblocks - Time constraints. Hopefully all the mornings will be enough.
+### Emmanuel Edamwen
+* Last Time - QC, Tried to get started on Project 2 but had some technical issues, studied for PD1.
+* Today - Get everything set up, test out an Aura component.
+* Roadblocks - Time management.
+### Jose Rodriguez
+* Last Time - QC, Reviewed for 1-on-1, attempted to clone the repository but had some issues. Worked a bit on an Aura component.
+* Today - Do 1-on-1, work more on Project 2.
+* Roadblocks - Time constraints.
+### Kale Moore
+* Last Time - QC, Apex class mostly finished but still needs some debugging.
+* Today - Work on my LWC and an Apex trigger. Maybe get started on an Aura component, if possible.
+* Roadblocks - Time constraints.
