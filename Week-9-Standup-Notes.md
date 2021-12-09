@@ -52,3 +52,21 @@
 * Last Time - QC, Apex class mostly finished but still needs some debugging.
 * Today - Work on my LWC and an Apex trigger. Maybe get started on an Aura component, if possible.
 * Roadblocks - Time constraints.
+
+## Thursday 12/9/2021
+### Douglas Lee
+* Last Time - Finished LWC layout, some coding still needed.
+* Today - Finish coding LWC, work on Aura component and Apex.
+* Roadblocks - Time is the big concern. Also, Aura component needs to be functional.
+### Emmanuel Edamwen
+* Last Time - Studied for PD1, scheduled id. Made a LWC for displaying a case, but issues are still present.
+* Today - Fix LWC, work on Aura component.
+* Roadblocks - Time constraints/management.
+### Jose Rodriguez
+* Last Time - Worked on Experience cloud site design, Aura component.
+* Today - Figure out what LWC to make, code it out.
+* Roadblocks - Anxiety regarding Project 2. Time constraints are also big.
+### Kale Moore
+* Last Time - Lots of progress on my LWC, but it's not quite done yet.
+* Today - Finish the LWC as soon as possible, make an Apex trigger, get my Portfolio ready.
+* Roadblocks - Time constraints. I don't have as much time on Thursdays.
