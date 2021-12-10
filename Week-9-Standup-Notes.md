@@ -70,3 +70,21 @@
 * Last Time - Lots of progress on my LWC, but it's not quite done yet.
 * Today - Finish the LWC as soon as possible, make an Apex trigger, get my Portfolio ready.
 * Roadblocks - Time constraints. I don't have as much time on Thursdays.
+
+## Friday 12/10/2021
+### Douglas Lee
+* Last Time - Pretty much finished LWC, finished Portfolio.
+* Today - Fix up LWC, make Apex trigger and Aura component.
+* Roadblocks - Time, since it's the last day.
+### Emmanuel Edamwen
+* Last Time - Filled out most of portfolio, studied for PD1, got stuck on LWC.
+* Today - Aura component, Apex trigger, Apex test class.
+* Roadblocks - Time constraints, balancing everything that's going on.
+### Jose Rodriguez
+* Last Time - Worked more on Aura component, but having trouble with surfacing.
+* Today - Solve Aura component issues, then work on an LWC with remaining time.
+* Roadblocks - Will be out for 3:45 to 5:15 due to a prior commitment.
+### Kale Moore
+* Last Time - Portfolio finished. Static resources uploaded and LWC finished, pending some testing.
+* Today - Apex trigger, Aura component, Apex test classes if I've got time.
+* Roadblocks - Time constraints. This is the last day before the code freeze!
