@@ -14,3 +14,19 @@ Absent due to family medical issues.
 * Last Time - Finished Aura component and Experience cloud site.
 * Today - Prep for presentation as much as possible, present, quizzes.
 * Roadblocks - Time constraints.
+
+## Monday 12/14/2021
+### Douglas Lee
+* Last Time - Project presentations, studied for 1-on-1, took a PD1 practice exam.
+* Today - Study more for 1-on-1/QC, learn about Project 3, study for PD1.
+* Roadblocks - None foreseen.
+### Emmanuel Edamwen
+* Last Time - Presented Project 2, took PD1 practice exam, studied more.
+* Today - Study for 1-on-1, QC, and PD1.
+* Roadblocks - Balancing time.
+### Jose Rodriguez
+Absent due to family medical issues.
+### Kale Moore
+* Last Time - Quiz, presented Project 2, practice test for PD1.
+* Today - QC, more PD1 studying. Learn about Project 3.
+* Roadblocks - None foreseen.
