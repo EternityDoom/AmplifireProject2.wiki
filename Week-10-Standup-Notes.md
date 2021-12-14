@@ -15,7 +15,7 @@ Absent due to family medical issues.
 * Today - Prep for presentation as much as possible, present, quizzes.
 * Roadblocks - Time constraints.
 
-## Monday 12/14/2021
+## Tuesday 12/14/2021
 ### Douglas Lee
 * Last Time - Project presentations, studied for 1-on-1, took a PD1 practice exam.
 * Today - Study more for 1-on-1/QC, learn about Project 3, study for PD1.
